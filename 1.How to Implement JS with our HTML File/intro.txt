@@ -1,0 +1,14 @@
+1. How to implement JS with Our HTML File.
+-> there are 3 ways.
+    i. external js 
+        RULES:
+            a. create a new file with '.js' extension.
+            b. link with our html file using script tag with src attribute.
+            c. must be write before </body> tag.
+
+   ii. internal js :
+        RULES:
+            a. write js code in script tag.
+            b. must be write before </body> tag.
+
+  iii. inline js   : Comig Soon

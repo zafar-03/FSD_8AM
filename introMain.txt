@@ -1,0 +1,43 @@
+Full-stack Web Development:
+
+1. HTML+CSS+MQ+BT : 
+	Basic Website.
+
+2. C Language  : Logic
+3. CPP         : Logic	
+
+4. JS 
+5. ReactJS 
+6. NodeJS
+===================================
+=> What is HTML ? 
+-> HTML stands for Hyper text Markup Language.
+-> Version : HTML5
+
+=> USE : To create a Structure of Webpage/Website.
+	i. Webpage : single HTML File.
+       ii. Website : Collection of Webpages.
+
+
+=> What is CSS ?
+-> Cascading Style Sheet.
+-> CSS3
+=> USE : To design our Structure of Webpage/Website. 
+==========================================================
+=> What is JS ?
+-> JavaScript.
+-> Extension : ".js"
+=> USE : 
+	- To create a instructive and Dynamic Webpage/Website.
+	- To add Functionality in our Webpage/Website.
+
+-> ECMAScript.
+-> ES5(2009) and ES6(2015).
+	ES7(2016)
+	ES17
+
+==========================================================
+=> What is TS ?
+-> TypeScript.
+-> It's a high-level programming language that adds static typing with optional type annotations to JavaScript.
+-> Extension : ".ts"
