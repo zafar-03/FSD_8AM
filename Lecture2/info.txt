@@ -1,0 +1,60 @@
+=> new Added Topic : 
+* Comments :
+    - there are 2 types.
+        1. Single Line Comment :
+            Syntax : 
+                // code
+
+        2. Multiline Comment 
+            Syntax : 
+                /*
+                    code
+                */
+
+
+
+1. what is variables ?
+A variable is a named container used to store data values.
+
+
+2. understanding data types
+in C language : int,float,char etc..
+in JS : 
+        Number  : 12,3.4,-12,...
+        String  : 'A',"Zafar",....
+        Boolean : true,false,....
+        undifined
+        Object  : object,Array,null
+        bigInt  : 234n
+        function:
+
+
+3. declaring and initialization variables
+
+    a. - first declare only  (in C : int num;)
+       - assign value         (num=12;)  
+
+    b. - declare with assign value (in C : int num=12;)
+
+
+    IN JS : 
+        there are 3 keywords:
+            a. var 
+            b. let 
+            c. const 
+
+4. What it the Difference Between var,let and const ?
+
+
+        var                        let                            const 
+- We can use for variable    - We can use for variable        - We can use for variable 
+  declaration and              declaration and                  declaration and
+  initialization.              initialization.                  initialization.
+
+
+- We can declare             - We can declare                 - We cann't declare
+  without initialization.      without initialization.          without initialization.
+
+- We can Re-assign Value.    - We can Re-assign Value.        - We cann't Re-assign Value.
+
+- We can Re-declare.         - We cann't Re-declare.          - We cann't Re-declare.
