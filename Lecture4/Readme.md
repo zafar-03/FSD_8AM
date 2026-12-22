@@ -10,4 +10,5 @@ Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam animi ad earum d
 
 ## Screenshots : 
 1. Task1 : 
+
 ![Arithmatic Operation](Task2.png)
