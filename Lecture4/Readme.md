@@ -6,3 +6,8 @@ Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam animi ad earum d
 - HTML
 - CSS
 - JS
+
+
+## Screenshots : 
+1. Task1 : 
+![Arithmatic Operation](Task2.png)
