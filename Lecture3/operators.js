@@ -96,6 +96,6 @@
 // var v1 = true;
 // var v2 = "Raj";
 // console.log(v1+v2);
-var n1=11;
-var n2 =2;
-document.getElementById("h1").innerHTML = n1+n2;
+// var n1=11;
+// var n2 =2;
+// document.getElementById("h1").innerHTML = n1+n2;

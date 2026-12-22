@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>
+        Number 1 is : <span  id="heading1"></span>
+    </h2>
+    
+    <h2>
+        Number 2 is : <span  id="heading2"></span>
+    </h2>
+
+    <h2>
+        Addition : <span  id="add"></span>
+    </h2>
+
+
+    <script>
+        var num1 = Number(prompt("Enter The value of Number 1:"));
+        var num2 = Number(prompt("Enter The value of Number 2:"));
+
+        document.getElementById("heading1").innerHTML = num1;
+        document.getElementById("heading2").innerHTML = num2;
+        document.getElementById("add").innerHTML = num1+num2;
+
+        // var num1 = Number(prompt("Enter The value of Number 1:"));
+        // var num2 = Number(prompt("Enter The value of Number 2:"));
+
+
+        // console.log(num1);
+        // console.log(num2);
+
+        // console.log("Addition :",num1+num2);
+
+
+    </script>
+</body>
+</html>
