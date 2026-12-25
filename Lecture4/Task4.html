@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1>Before Swapping</h1>
+        <h2>Value of n1 <span id="n1"></span></h2>
+        <h2>Value of n2 <span id="n2"></span></h2>
+
+        <h1>After Swapping</h1>
+        <h2>Value of n1 <span id="n11"></span></h2>
+        <h2>Value of n2 <span id="n12"></span></h2>
+
+    </div>
+
+    <script>
+        var n1 = 12;
+        var n2 = 3;
+
+        // console.log("Value of N1 :",n1);
+        // console.log("Value of N2 :",n2);
+
+        document.getElementById("n1").innerHTML = n1;
+        document.getElementById("n2").innerHTML = n2;
+
+
+        var temp = n1;
+        n1 = n2;
+        n2 = temp;
+
+        // console.log("After Swapping :");
+        // console.log("Value of N1 :",n1);
+        // console.log("Value of N2 :",n2);
+        document.getElementById("n11").innerHTML = n1;
+        document.getElementById("n12").innerHTML = n2;
+
+
+    </script>
+</body>
+</html>

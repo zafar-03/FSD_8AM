@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f4f7fb;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        section {
+            width: 350px;
+            padding: 35px 25px;
+            background: #ffffff;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e5eaf1;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #2563eb;
+            margin-bottom: 20px;
+            text-transform: capitalize;
+        }
+
+        h2 {
+            font-size: 20px;
+            color: #475569;
+            margin-bottom: 18px;
+        }
+
+        #marks {
+            color: #16a34a;
+            font-weight: 700;
+        }
+
+        h3 {
+            display: inline-block;
+            padding: 8px 22px;
+            background: #dbeafe;
+            color: #1d4ed8;
+            border-radius: 8px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section>
+        <h1 id="name"></h1>
+        <h2>Marks: <span id="marks"></span></h2>
+        <h3 id="grade"></h3>
+    </section>
+
+
+    <script>
+        var name = prompt("Enter Student Name :");
+        var marks = Number(prompt("Enter Marks(0-100) : "));
+        var grade;
+        document.getElementById("name").innerHTML = name;
+        document.getElementById("marks").innerHTML = marks;
+
+        // console.log("Marks :",marks);
+
+        if (marks >= 90 && marks <= 100) {
+            grade = "A+ Grade";
+        } else if (marks >= 80 && marks < 90) {
+            grade = "A Grade";
+        } else if (marks >= 75 && marks < 80) {
+            grade = "B Grade";
+        } else if (marks >= 55 && marks < 75) {
+            grade = "C Grade";
+        } else if (marks >= 35 && marks < 55) {
+            grade = "D Grade";
+        } else if (marks < 35) {
+            grade = "F Grade";
+        } else {
+            grade = "Invalid Marks";
+        }
+
+        document.getElementById("grade").innerHTML = grade;
+
+    </script>
+</body>
+
+</html>
