@@ -12,3 +12,8 @@ Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam animi ad earum d
 1. Task1 : 
 
 ![Arithmatic Operation](Task2.png)
+
+
+## Explanation Video :
+
+https://drive.google.com/file/d/1Rf05_7IgBio8KAv41Kgh-7JflrhkgD-o/view?usp=sharing
