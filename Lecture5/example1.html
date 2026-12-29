@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: rgb(18, 18, 18);
+        }
+
+        table,
+        tr,
+        td {
+            color: black;
+            font-size: 32px;
+            font-family: calibri;
+        }
+
+        td {
+            border-bottom: 1px solid white;
+        }
+
+        table {
+            width: 50%;
+            margin: auto;
+            /* border-collapse: collapse; */
+        }
+
+        tr:nth-child(odd) {
+            background-color: lightseagreen;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgb(108, 179, 175);
+        }
+    </style>
+
+</head>
+
+<body>
+    <table id="table">
+        <tr>
+            <td>2 is Even Number.</td>
+        </tr>
+        <tr>
+            <td>5 is Odd Number.</td>
+        </tr>
+    </table>
+
+    <script>
+        // 
+        for (let i = 1; i <= 10; i++) {
+            if (i % 2 == 0) {
+                document.getElementById("table").innerHTML += `<tr>
+                <td>${i} is Even Number.</td>
+            </tr>`;
+            } else {
+                {
+                    document.getElementById("table").innerHTML += `<tr>
+                <td>${i} is Odd Number.</td>
+            </tr>`;
+                }
+            }
+        }
+    </script>
+</body>
+
+</html>

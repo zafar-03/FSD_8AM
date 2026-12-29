@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Light Theme */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f4f7fc;
+            color: #2d3748;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            color: #2563eb;
+            font-size: 32px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            max-width: 450px;
+            background: #ffffff;
+            border-collapse: collapse;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        td {
+            padding: 16px 20px;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 16px;
+            color: #374151;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            margin: 8px 0;
+            border: 1px solid #d1d5db;
+            border-radius: 7px;
+            outline: none;
+            font-size: 15px;
+            background: #f9fafb;
+            color: #1f2937;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #2563eb;
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 12px;
+            background: #2563eb;
+            color: #ffffff;
+            border: none;
+            border-radius: 7px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        #ans {
+            width: 100%;
+            max-width: 450px;
+            margin-top: 20px;
+            padding: 18px;
+            background: #ffffff;
+            border-radius: 10px;
+            border-left: 4px solid #2563eb;
+            color: #1e40af;
+            font-size: 17px;
+            font-weight: 600;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Loops</h1>
+    <table>
+        <tr>
+            <td>1. check given Number is Prime or Not.</td>
+        </tr>
+        <tr>
+            <td>2. check given Number is Pelindrome or Not.</td>
+        </tr>
+        <tr>
+            <td>3. check given Number is Perfect or Not.</td>
+        </tr>
+        <tr>
+            <td>
+                <input type="text" id="choice" placeholder="Enter Your Choice :">
+                <br>
+                <input type="text" id="num" placeholder="Enter a Number :">
+                <br>
+                <button id="btn">Click</button>
+            </td>
+        </tr>
+    </table>
+
+    <div id="ans">
+
+    </div>
+
+
+
+    <script>
+        document.getElementById("btn").onclick = function () {
+            var choice = Number(document.getElementById("choice").value);
+            var num = Number(document.getElementById("num").value);
+
+            if (choice == 1) {
+                var count = 0
+                for (let i = 1; i <= num; i++) {
+                    if (num % i == 0) {
+                        count++;
+                    }
+                }
+                if (count == 2) {
+                    document.getElementById("ans").innerHTML = `${num} is a Prime Number.`;
+                } else {
+                    document.getElementById("ans").innerHTML = `${num} is not a Prime Number.`;
+
+                }
+
+            } else if (choice == 2) {
+
+            } else if (choice == 3) {
+
+            } else {
+                document.getElementById("ans").innerHTML = "Please Select Valid Operation";
+            }
+        }
+    </script>
+</body>
+
+</html>
