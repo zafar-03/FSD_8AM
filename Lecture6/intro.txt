@@ -1,0 +1,30 @@
+=> What is a Function ? 
+-> It's a Block of Code which is Perform Specific Task.
+
+-> There are Two Categories.
+    1. In-Built Function (Pre-defined/Language Defined Function)
+        ex. prompt(),alert(),.....
+
+
+    2. User-defined Function (Custom Defined Function)
+        - Normal Function (Name Function)
+        - arrow function 
+        - IIFE function 
+        - callback function
+        - recursion function
+        - Nested Function
+
+
+        {
+            1. without argument and without return type
+               TNRN(take nothing return nothing) 
+
+            2. with argument and without return type
+               TSRN(take something return nothing)
+
+            3. without argument and with return type
+               TNRS(take nothing return something)
+
+            4. with argument and with return type
+               TSRS(take something return something) 
+        }
