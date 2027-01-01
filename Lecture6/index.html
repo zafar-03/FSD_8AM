@@ -1,15 +1,148 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #0f1117;
+            color: #e4e6eb;
+            color-scheme: dark;
+        }
+
+        section {
+            width: 100%;
+            max-width: 420px;
+            padding: 30px;
+            background: #1a1d27;
+            border: 1px solid #2a2e3b;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+
+        /* inputs */
+        section div:nth-child(1) {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            font-size: 16px;
+            color: #e4e6eb;
+            background: #11131a;
+            border: 2px solid #2f3342;
+            border-radius: 8px;
+            outline: none;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        input::placeholder {
+            color: #7c8191;
+        }
+
+        input:focus {
+            border-color: #7c8cff;
+            box-shadow: 0 0 0 3px rgba(124, 140, 255, 0.25);
+        }
+
+        /* buttons */
+        section div:nth-child(2) {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 10px;
+        }
+
+        button {
+            grid-column: span 2;
+            padding: 12px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #c7ceff;
+            background: #262a3a;
+            border: 1px solid #363b50;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s, color 0.3s, transform 0.2s;
+        }
+
+        button:nth-child(n+4) {
+            grid-column: span 3;
+        }
+
+        button:hover {
+            color: #0f1117;
+            background: #7c8cff;
+            transform: translateY(-2px);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        button:focus-visible {
+            outline: 3px solid #f6ad55;
+            outline-offset: 2px;
+        }
+
+        /* result */
+        section div:nth-child(3) {
+            margin-top: 25px;
+            padding: 15px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 600;
+            color: #6ee7b7;
+            background: #11131a;
+            border: 1px dashed #2f6b55;
+            border-radius: 8px;
+        }
+    </style>
 </head>
+
 <body>
-    
+    <section>
+        <div>
+            <input type="number" id="num1" placeholder="Enter a Number1" required>
+            <input type="number" id="num2" placeholder="Enter a Number2" required>
+        </div>
+        <div>
+            <button>add(+)</button>
+            <button>sub(-)</button>
+            <button>mul(*)</button>
+            <button>div(/)</button>
+            <button>mol(%)</button>
+        </div>
+
+        <div id="ans">
+            
+        </div>
+    </section>
 
     <!-- <script src="inbuilt.js"></script> -->
 
-    <script src="normalfunction.js"></script>
+    <!-- <script src="normalfunction.js"></script> -->
+
+    <!-- <script src="arrowfu.js"></script> -->
+
+    <script src="example.js"></script>
 </body>
+
 </html>

@@ -85,9 +85,9 @@ function functioname(){
 step 2: function calling/invoked function
 functioname();
 */
-// function pi(){
-//     return 3.14;
-// }
+function pi(){
+    return 3.14;
+}
 // console.log(pi());
 // var ans = pi();
 // console.log(ans);
@@ -103,7 +103,7 @@ function result(marks){
     }
 }
 
-console.log(result(25));
+// console.log(result(25));
 
 
 // add,sub,......,
